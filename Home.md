@@ -1,6 +1,6 @@
 Welcome to the Project Decay wiki
 
-## Pages:
+# Pages:
 
 ## Information of mod:
 
