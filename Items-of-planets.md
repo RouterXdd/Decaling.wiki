@@ -16,4 +16,6 @@ lead(Vanilla)
 ## **Old Decalin items**:
 Coal(Vanilla)
 
+![iod](https://github.com/RouterXdd/Decaling/assets/91018607/f8340564-7d49-4142-abe8-11e5d6be91f3)[Iod](https://github.com/RouterXdd/Decaling/wiki/Iod)
+
 ## **Old Tantros items**:
