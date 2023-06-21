@@ -4,6 +4,6 @@ Welcome to the Project Decay wiki
 
 ## Information of mod:
 
-**[Items of mod](https://github.com/RouterXdd/Decaling/wiki/Items-of-planets)**
+# **[Items of mod](https://github.com/RouterXdd/Decaling/wiki/Items-of-planets)**
 
 ## Bonus information:
