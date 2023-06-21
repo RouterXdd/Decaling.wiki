@@ -8,4 +8,5 @@ Description: The remaining material from process of decaying on Decalin
 * explosiveness: 0
 * flammability: 0 
 * radioactivity: 0
+* charge: 0
 * decay: 1
